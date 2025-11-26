@@ -1,0 +1,6 @@
+@import "tailwindcss";
+/* Add this to your global CSS file */
+:root {
+  /* Set the scroll-padding-top value slightly larger than your fixed header's height (e.g., 6rem or 24 units in Tailwind) */
+  scroll-padding-top: 5rem; /* Equivalent to Tailwind's scroll-pt-32 */
+}
