@@ -12,7 +12,7 @@ export default function Footer() {
 
   return (
     // Increased padding, slightly darker background color, and subtle shadow for separation
-    <footer className="   border-t border-gray-200 py-10 sm:py-12">
+    <footer className="     border-gray-200 py-10 sm:py-12">
       <div className=" mx-auto px-6 sm:px-8 lg:px-12 flex flex-col items-center justify-center">
         
         {/* Social Links / Call-to-Action */}
