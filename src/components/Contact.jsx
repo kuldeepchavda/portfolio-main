@@ -52,7 +52,7 @@ export default function Contact() {
         </h3>
       </div>
 
-      <div className="flex flex-col lg:flex-row gap-12 lg:gap-6   mx-auto">
+      <div className="flex flex-col lg:flex-row gap-12 lg:gap-6    justify-center mx-auto">
 
         {/* Contact Form */}
         <div className=" w-full   lg:w-1/2 bg-white p-8 rounded-xl shadow-lg border border-gray-200">
@@ -121,7 +121,7 @@ export default function Contact() {
         </div>
 
         {/* Contact Sidebar */}
-        <div className="  p-8 w-full lg:w-1/2 min-h-11/12 bg-indigo-600 rounded-xl shadow-lg text-white flex flex-col justify-start">
+        <div className="  p-8 w-full lg:w-fit min-h-11/12 bg-indigo-600 rounded-xl shadow-lg text-white flex flex-col justify-start">
           <h4 className="text-2xl font-bold mb-4">Contact Details</h4>
           <p className="mb-6 text-indigo-100">
             Feel free to reach out directly via email or LinkedIn.
