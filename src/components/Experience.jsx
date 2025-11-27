@@ -36,7 +36,7 @@ export default function Experience() {
   );
 
   return (
-    <section id="experience" className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-20 sm:py-28">
+    <section id="experience" className=" mx-auto px-6 sm:px-8 lg:px-12 py-20 sm:py-28">
       
       {/* Section Header with Icon */}
       <h3 className="text-3xl font-extrabold text-gray-900 mb-12 flex items-center">

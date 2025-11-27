@@ -5,7 +5,7 @@ export default function Hero() {
     // Adjust padding to account for the fixed header (if used) and increase space
     <section className=" mx-auto px-6 sm:px-8 lg:px-12 pt-28 pb-20 sm:pt-36 sm:pb-24">
       
-      <div className="flex flex-col md:flex-row items-center md:items-start gap-12 sm:gap-16">
+      <div className="flex flex-col align-center lg:flex-row items-center lg:items-start gap-12 sm:gap-16">
         
         {/* Profile Image - Larger, more prominent, and subtle ring/shadow effect */}
         <div className="shrink-0">

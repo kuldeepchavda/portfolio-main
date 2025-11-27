@@ -45,17 +45,17 @@ export default function Contact() {
   const emailAddress = "23f3002284@ds.study.iitm.ac.in";
 
   return (
-    <section id="contact" className="mx-auto sm:px-8 p-3">
+    <section id="contact" className="mx-auto   sm:px-8 p-3">
       <div className="text-center mb-12">
         <h3 className="text-4xl font-extrabold text-gray-900 mb-3">
           Let's Connect
         </h3>
       </div>
 
-      <div className="flex flex-col md:flex-row gap-12 max-w-5xl mx-auto">
+      <div className="flex flex-col lg:flex-row gap-12 lg:gap-6   mx-auto">
 
         {/* Contact Form */}
-        <div className="md:w-2/3 bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+        <div className=" w-full   lg:w-1/2 bg-white p-8 rounded-xl shadow-lg border border-gray-200">
           <h4 className="text-2xl font-bold text-indigo-600 mb-6">
             Send a Direct Message
           </h4>
@@ -121,7 +121,7 @@ export default function Contact() {
         </div>
 
         {/* Contact Sidebar */}
-        <div className="md:w-1/3 p-8 bg-indigo-600 rounded-xl shadow-lg text-white">
+        <div className="  p-8 w-full lg:w-1/2 min-h-11/12 bg-indigo-600 rounded-xl shadow-lg text-white flex flex-col justify-start">
           <h4 className="text-2xl font-bold mb-4">Contact Details</h4>
           <p className="mb-6 text-indigo-100">
             Feel free to reach out directly via email or LinkedIn.

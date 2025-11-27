@@ -13,7 +13,7 @@ function App() {
     // <div className="min-w-screen">
       <div className="min-h-screen bg-white w-full sm:w-10/12 mx-auto">
         <Header />
-        <main pt-20 md:pt-24>
+        <main className="pt-20 md:pt-24 mx-auto">
           <Hero />
           <Experience />
           <Education />
