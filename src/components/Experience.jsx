@@ -61,7 +61,7 @@ export default function Experience() {
           company="WCB Research"
           duration="2024"
           link="https://wcbresearch.org" // <- New link prop
-          description="Developed a website for a foundation working on forest research and educational initiatives. Implemented backend features and integrated email-based automation into the system."
+          description="Integrated email-based automation into the system for a foundation working on forest research and educational initiatives.  "
         />
 
         {/* Job 3: ZOHAYO (LLP) - No link, renders company name only */}
